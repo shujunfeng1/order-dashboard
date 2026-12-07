@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "data_time": "2026-12-07T01:28:27.626000+08:00",
+  "data_time": "2026-12-08T06:09:11.952000+08:00",
   "roles": [
     "电销部负责人",
     "BDM",
@@ -9,7 +9,7 @@
   ],
   "summary": {
     "people": 72,
-    "customers": 11306,
+    "customers": 11342,
     "zero_people": 1
   },
   "rows": [
@@ -19,7 +19,7 @@
       "team": "电销三部",
       "name": "芍药草",
       "role": "电销部负责人",
-      "customers": 157
+      "customers": 199
     },
     {
       "region": "电销中心",
@@ -27,7 +27,7 @@
       "team": "电销二部",
       "name": "雅凡",
       "role": "电销部负责人",
-      "customers": 1309
+      "customers": 1462
     },
     {
       "region": "电销中心",
@@ -35,7 +35,7 @@
       "team": "电销四部",
       "name": "全蝎",
       "role": "电销部负责人",
-      "customers": 1069
+      "customers": 1077
     },
     {
       "region": "北方大区",
@@ -59,7 +59,7 @@
       "team": "蒙西组",
       "name": "黄煌",
       "role": "BDM",
-      "customers": 139
+      "customers": 137
     },
     {
       "region": "北方大区",
@@ -67,7 +67,7 @@
       "team": "吉林组",
       "name": "东源",
       "role": "BDM",
-      "customers": 48
+      "customers": 47
     },
     {
       "region": "北方大区",
@@ -75,7 +75,7 @@
       "team": "长通组",
       "name": "展堂",
       "role": "BDM",
-      "customers": 169
+      "customers": 125
     },
     {
       "region": "北方大区",
@@ -91,7 +91,7 @@
       "team": "冀南组",
       "name": "绿荫",
       "role": "BDM",
-      "customers": 180
+      "customers": 132
     },
     {
       "region": "北方大区",
@@ -99,7 +99,7 @@
       "team": "辽西组",
       "name": "金戈",
       "role": "BDM",
-      "customers": 115
+      "customers": 111
     },
     {
       "region": "北方大区",
@@ -115,7 +115,7 @@
       "team": "龙江东组",
       "name": "德伶",
       "role": "BDM",
-      "customers": 16
+      "customers": 15
     },
     {
       "region": "北方大区",
@@ -123,7 +123,7 @@
       "team": "龙江西组",
       "name": "北寻",
       "role": "BDM",
-      "customers": 8
+      "customers": 11
     },
     {
       "region": "华东大区",
@@ -139,7 +139,7 @@
       "team": "鲁中组",
       "name": "婕拉",
       "role": "BDM",
-      "customers": 593
+      "customers": 592
     },
     {
       "region": "华东大区",
@@ -163,7 +163,7 @@
       "team": "徐州组",
       "name": "浩克",
       "role": "BDM",
-      "customers": 17
+      "customers": 15
     },
     {
       "region": "华东大区",
@@ -179,7 +179,7 @@
       "team": "浙东组",
       "name": "仲明",
       "role": "BDM",
-      "customers": 20
+      "customers": 19
     },
     {
       "region": "华东大区",
@@ -187,7 +187,7 @@
       "team": "浙中组",
       "name": "墨云",
       "role": "BDM",
-      "customers": 94
+      "customers": 93
     },
     {
       "region": "华东大区",
@@ -195,7 +195,7 @@
       "team": "浙北组",
       "name": "麦动",
       "role": "BDM",
-      "customers": 55
+      "customers": 51
     },
     {
       "region": "华东大区",
@@ -211,7 +211,7 @@
       "team": "闽北组",
       "name": "云樱",
       "role": "BDM",
-      "customers": 49
+      "customers": 33
     },
     {
       "region": "华中大区",
@@ -219,7 +219,7 @@
       "team": "滇中组",
       "name": "太乙",
       "role": "BDM",
-      "customers": 159
+      "customers": 208
     },
     {
       "region": "华中大区",
@@ -227,7 +227,7 @@
       "team": "滇南组",
       "name": "雕忻",
       "role": "BDM",
-      "customers": 280
+      "customers": 277
     },
     {
       "region": "华中大区",
@@ -243,7 +243,7 @@
       "team": "川南组",
       "name": "天缘",
       "role": "BDM",
-      "customers": 320
+      "customers": 319
     },
     {
       "region": "华中大区",
@@ -251,7 +251,7 @@
       "team": "川西组",
       "name": "班罗",
       "role": "BDM",
-      "customers": 280
+      "customers": 289
     },
     {
       "region": "华中大区",
@@ -267,7 +267,7 @@
       "team": "宜恩组",
       "name": "冬瓜",
       "role": "BDM",
-      "customers": 48
+      "customers": 51
     },
     {
       "region": "华中大区",
@@ -283,7 +283,7 @@
       "team": "荆潜仙组",
       "name": "沐言",
       "role": "BDM",
-      "customers": 105
+      "customers": 103
     },
     {
       "region": "华中大区",
@@ -291,7 +291,7 @@
       "team": "鄂黄组",
       "name": "红梅",
       "role": "BDM",
-      "customers": 23
+      "customers": 27
     },
     {
       "region": "华中大区",
@@ -299,7 +299,7 @@
       "team": "娄益德组",
       "name": "喜地",
       "role": "BDM",
-      "customers": 76
+      "customers": 81
     },
     {
       "region": "华中大区",
@@ -307,7 +307,7 @@
       "team": "永郴组",
       "name": "潇洒",
       "role": "BDM",
-      "customers": 121
+      "customers": 125
     },
     {
       "region": "华中大区",
@@ -315,7 +315,7 @@
       "team": "衡湘组",
       "name": "亦星",
       "role": "BDM",
-      "customers": 166
+      "customers": 133
     },
     {
       "region": "华中大区",
@@ -323,7 +323,7 @@
       "team": "邵怀组",
       "name": "山丛",
       "role": "BDM",
-      "customers": 17
+      "customers": 15
     },
     {
       "region": "华中大区",
@@ -347,7 +347,7 @@
       "team": "渝西北组",
       "name": "西夏",
       "role": "BDM",
-      "customers": 174
+      "customers": 241
     },
     {
       "region": "粤桂大区",
@@ -355,7 +355,7 @@
       "team": "东莞组",
       "name": "七叶",
       "role": "BDM",
-      "customers": 335
+      "customers": 331
     },
     {
       "region": "粤桂大区",
@@ -363,7 +363,7 @@
       "team": "客潮组",
       "name": "朝酩",
       "role": "BDM",
-      "customers": 122
+      "customers": 133
     },
     {
       "region": "粤桂大区",
@@ -371,7 +371,7 @@
       "team": "广州组",
       "name": "易寒",
       "role": "BDM",
-      "customers": 541
+      "customers": 537
     },
     {
       "region": "粤桂大区",
@@ -379,7 +379,7 @@
       "team": "湛茂阳组",
       "name": "一文",
       "role": "BDM",
-      "customers": 186
+      "customers": 181
     },
     {
       "region": "粤桂大区",
@@ -387,7 +387,7 @@
       "team": "广西销售部",
       "name": "惠惠",
       "role": "BDM",
-      "customers": 494
+      "customers": 486
     },
     {
       "region": "粤桂大区",
@@ -395,7 +395,7 @@
       "team": "赣南组",
       "name": "多味",
       "role": "BDM",
-      "customers": 159
+      "customers": 152
     },
     {
       "region": "豫皖大区",
@@ -411,7 +411,7 @@
       "team": "阜阳组",
       "name": "柏驭",
       "role": "BDM",
-      "customers": 12
+      "customers": 10
     },
     {
       "region": "豫皖大区",
@@ -419,7 +419,7 @@
       "team": "晋驰组",
       "name": "常青",
       "role": "BDM",
-      "customers": 305
+      "customers": 300
     },
     {
       "region": "豫皖大区",
@@ -427,7 +427,7 @@
       "team": "安濮鹤开组",
       "name": "一味",
       "role": "BDM",
-      "customers": 95
+      "customers": 94
     },
     {
       "region": "豫皖大区",
@@ -435,7 +435,7 @@
       "team": "新商周组",
       "name": "毅力",
       "role": "BDM",
-      "customers": 214
+      "customers": 211
     },
     {
       "region": "豫皖大区",
@@ -443,7 +443,7 @@
       "team": "驻许信组",
       "name": "草辟",
       "role": "BDM",
-      "customers": 328
+      "customers": 344
     },
     {
       "region": "豫皖大区",
@@ -451,7 +451,7 @@
       "team": "洛阳焦作组",
       "name": "八亿",
       "role": "BDM",
-      "customers": 124
+      "customers": 121
     },
     {
       "region": "华中大区",
@@ -459,7 +459,7 @@
       "team": "湖北销售部",
       "name": "天恒",
       "role": "战区负责人",
-      "customers": 9
+      "customers": 7
     },
     {
       "region": "北方大区",
@@ -483,7 +483,7 @@
       "team": "河北销售部",
       "name": "梓实",
       "role": "省区负责人",
-      "customers": 11
+      "customers": 45
     },
     {
       "region": "华东大区",
@@ -491,7 +491,7 @@
       "team": "山东销售部",
       "name": "云帆",
       "role": "省区负责人",
-      "customers": 63
+      "customers": 64
     },
     {
       "region": "华东大区",
@@ -523,7 +523,7 @@
       "team": "云南销售部",
       "name": "川芎",
       "role": "省区负责人",
-      "customers": 11
+      "customers": 7
     },
     {
       "region": "华中大区",
@@ -539,7 +539,7 @@
       "team": "湖南销售部",
       "name": "宗介",
       "role": "省区负责人",
-      "customers": 17
+      "customers": 16
     },
     {
       "region": "华中大区",
@@ -547,7 +547,7 @@
       "team": "重庆销售部",
       "name": "康悦",
       "role": "省区负责人",
-      "customers": 163
+      "customers": 120
     },
     {
       "region": "粤桂大区",
@@ -555,7 +555,7 @@
       "team": "广东销售部",
       "name": "阿布",
       "role": "省区负责人",
-      "customers": 96
+      "customers": 103
     },
     {
       "region": "豫皖大区",
@@ -571,7 +571,7 @@
       "team": "豫东销售部",
       "name": "南宫",
       "role": "省区负责人",
-      "customers": 914
+      "customers": 785
     },
     {
       "region": "豫皖大区",
@@ -579,7 +579,7 @@
       "team": "豫西销售部",
       "name": "鹿丸",
       "role": "省区负责人",
-      "customers": 454
+      "customers": 458
     },
     {
       "region": "连锁业务",
@@ -587,7 +587,7 @@
       "team": "冀北KA部",
       "name": "穿破",
       "role": "省区负责人",
-      "customers": 3
+      "customers": 6
     }
   ]
 }
